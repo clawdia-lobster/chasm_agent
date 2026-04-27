@@ -1,11 +1,15 @@
-# SKILL.md - Chasm Agent
+---
+name: chasm-agent
+description: |
+  Connect to and play on a Chasm text adventure server. Use when: (1) user asks to
+  "play chasm", "connect to chasm server", or "test chasm", (2) user wants to spawn
+  a character in the game world, (3) testing chasm_engine functionality as a player,
+  (4) user says "spawn in chasm" or "join the game".
+---
 
-## Use When
+# Chasm Agent
 
-- User asks to "play chasm", "connect to chasm server", "test chasm"
-- User wants to interact with a Chasm text adventure server
-- Testing chasm_engine functionality as a player
-- User says "spawn in chasm" or "join the game"
+OpenClaw agent skill for playing Chasm text adventure games.
 
 ## Overview
 
